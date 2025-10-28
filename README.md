@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# 🎟️ Ticket Management Web App (React Version)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🧩 Overview
+This is the **React implementation** of the Multi-Framework Ticket Management Web App.  
+It provides a complete user experience — from authentication to dashboard and ticket management — built with **React** and **React Router DOM**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌟 Features
+✅ **Landing Page**
+- Hero section with wavy SVG background and decorative circle  
+- “Login” and “Get Started” buttons  
+- Responsive design (mobile, tablet, desktop)  
+- Consistent header and footer across all pages  
 
-### `npm start`
+✅ **Authentication**
+- Login and Signup forms with field validation  
+- Inline error messages and toast notifications  
+- Simulated authentication using `localStorage` token: `ticketapp_session`  
+- Redirect to dashboard on successful login  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+✅ **Dashboard**
+- Displays summary stats:
+  - Total tickets
+  - Open tickets
+  - In Progress tickets
+  - Closed tickets  
+- Navigation link to Ticket Manager  
+- Logout clears session and redirects to landing page  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+✅ **Ticket Manager (CRUD)**
+- Create, Read, Update, Delete tickets  
+- Form validation for `title` and `status`  
+- Inline and toast success/error messages  
+- Status color codes:
+  - 🟩 Open → Green
+  - 🟨 In Progress → Amber
+  - ⬜ Closed → Gray  
 
-### `npm test`
+✅ **Error Handling**
+- Redirect unauthorized users to login  
+- Friendly error messages:
+  - “Your session has expired — please log in again.”
+  - “Failed to load tickets. Please retry.”
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+✅ **Accessibility**
+- Semantic HTML, alt texts, and visible focus states  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🧱 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+ticket-webapp-react/
+├── src/
+│ ├── components/
+│ ├── pages/
+│ ├── styles/
+│ ├── App.js
+│ └── index.js
+└── public/
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Technologies Used
+- **React 18**
+- **React Router DOM 6**
+- **CSS3 (Flexbox & Grid)**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Setup Instructions
+```bash
+git clone https://github.com/yourusername/ticket-webapp-react.git
+cd ticket-webapp-react
+npm install
+npm start
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Visit → http://localhost:3000
 
-## Learn More
+👥 Test User
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Email: user@example.com
+Password: password123
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Notes
 
-### Code Splitting
+Authentication and CRUD actions are simulated using localStorage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Protected routes redirect unauthenticated users to Login
 
-### Analyzing the Bundle Size
+📚 Accessibility
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Uses semantic HTML and ARIA labels
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Form validation feedback visible to screen readers
