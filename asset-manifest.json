@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Ticket-App-React/static/css/main.69c89e96.css",
+    "main.js": "/Ticket-App-React/static/js/main.8af84e90.js",
+    "index.html": "/Ticket-App-React/index.html",
+    "main.69c89e96.css.map": "/Ticket-App-React/static/css/main.69c89e96.css.map",
+    "main.8af84e90.js.map": "/Ticket-App-React/static/js/main.8af84e90.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69c89e96.css",
+    "static/js/main.8af84e90.js"
+  ]
+}
